@@ -1,0 +1,9 @@
+/* V3.1.54: original compact category rail relocated immediately below search. */
+body[data-role=Customer] .market-browse .top-categories54{display:flex!important;align-items:stretch;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 0 9px;margin:0 0 7px;scroll-snap-type:x proximity}
+body[data-role=Customer] .market-browse .top-categories54 .market-category{display:flex!important;flex-direction:column;align-items:center;justify-content:center;scroll-snap-align:start;border:1px solid var(--ds-border,#d6deed);border-radius:10px;background:var(--ds-paper,#fff);color:var(--ds-text,#142c4b);flex:0 0 68px!important;width:68px!important;min-width:68px!important;max-width:68px!important;height:76px!important;min-height:76px!important;padding:3px!important;gap:3px!important}
+body[data-role=Customer] .market-browse .top-categories54 .market-category.selected{border-color:var(--ds-primary,#343c87)!important;background:var(--ds-soft,#eef0ff)!important;color:var(--ds-text,#142c4b)!important}
+body[data-role=Customer] .market-browse .top-categories54 .market-category img{width:56px!important;height:42px!important;object-fit:cover!important;border-radius:5px}
+body[data-role=Customer] .market-browse .top-categories54 .all-category48 img{width:58px!important;height:48px!important;object-fit:contain!important;border-radius:0}
+body[data-role=Customer] .market-browse .top-categories54 .market-category span{font-size:10px!important;line-height:1.12;text-align:center;overflow-wrap:anywhere}
+body[data-role=Customer] .market-browse .category-see54{font-weight:700}
+body[data-role=Customer] .category-grid50 .market-category img{object-fit:cover!important;border-radius:6px}

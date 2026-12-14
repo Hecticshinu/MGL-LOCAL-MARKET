@@ -1,0 +1,38 @@
+
+/* V3.1.49 opt-in role colours. No changes to legacy defaults outside Customer. */
+body[data-design49=yes]{--neo-bg:var(--ds-paper)!important;--neo-surface:var(--ds-paper)!important;--neo-soft:var(--ds-soft)!important;--neo-border:var(--ds-border)!important;--neo-accent:var(--ds-primary)!important;--neo-accent-strong:var(--ds-primary)!important;--neo-accent-text:var(--ds-accent)!important;--neo-hero:var(--ds-bg)!important;--neo-sales:var(--ds-soft)!important;--ink:var(--ds-text)!important;--muted:var(--ds-muted)!important;--green:var(--ds-primary)!important;--paper:var(--ds-paper)!important;--line:var(--ds-border)!important;--market-accent:var(--ds-primary)!important;--market-ink:var(--ds-text)!important;--market-soft:var(--ds-soft)!important;--market-surface:var(--ds-paper)!important;--market-line:var(--ds-border)!important;background:var(--ds-paper)!important;color:var(--ds-text)!important}
+body[data-design49=yes] header{background:var(--ds-bg)!important;color:var(--ds-on-bg)!important}
+body[data-design49=yes] header :is(h1,small,.header-user){color:var(--ds-on-bg)!important}
+body[data-design49=yes] .brand-icon{background:var(--ds-primary)!important;color:var(--ds-on-primary)!important}
+body[data-design49=yes] :is(.market-switch .chosen,.market-filter-row .selected,.market-add,.cart-pill48,.qty46,.pdp-buy33 button[type=submit],.app-bottom-nav button.active,.market-bottom-nav button.chosen){background:var(--ds-primary)!important;color:var(--ds-on-primary)!important;box-shadow:none!important}
+body[data-design49=yes] :is(.cart-pill48 small,.qty46 button,.market-bottom-nav button.chosen span){color:var(--ds-on-primary)!important}
+body[data-design49=yes] .market-bottom-nav button.chosen{border-radius:13px!important}
+body[data-design49=yes] .market-bottom-nav button.chosen:after{display:none!important}
+body[data-role=Customer] .market-switch button{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:58px!important}
+body .main-art49{width:52px!important;height:52px!important;max-width:none!important;object-fit:contain!important;flex:none}
+body[data-role=Customer] .market-browse .market-category-strip .market-category{flex:0 0 72px!important;width:72px!important;min-width:72px!important;max-width:72px!important;height:83px!important;max-height:83px!important}
+body[data-role=Customer] .market-browse .market-category-strip .all-category48 img,body .all-art49{width:64px!important;height:60.8px!important;max-width:none!important;object-fit:contain!important;flex:none;aspect-ratio:200/190}
+body[data-role=Customer] .market-browse .market-category-strip .market-category.selected{box-shadow:none!important}
+body .ds-seasonrail49{display:flex;overflow-x:auto;gap:6px;padding:8px 0;scrollbar-width:none}
+body .ds-seasonrail49 button{flex:0 0 72px;min-height:83px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;padding:3px!important;font-size:10px!important;background:var(--ds-soft,var(--neo-soft))!important;color:var(--ds-text,var(--ink))!important;border:1px solid transparent!important}
+body .ds-seasonrail49 button[aria-pressed=true]{border-color:var(--ds-primary,var(--neo-accent))!important}
+.ds-seasonrail49 i{font-size:35px;font-style:normal;height:61px;display:grid;place-items:center}
+body .ds-hero49{display:grid;grid-template-columns:minmax(0,1fr) 29%;gap:8px;background:var(--ds-bg,#E7EDF6)!important;color:var(--ds-on-bg,#142C4B)!important;border-radius:16px;padding:17px;margin:8px 0 12px;align-items:center}
+body .ds-hero49 :is(h2,p,small){color:var(--ds-on-bg,#142C4B)!important;opacity:1!important}
+.ds-hero49 h2{font-size:23px;line-height:1.14;margin:5px 0}.ds-hero49 p{font-size:12px;margin:6px 0 10px}.ds-hero49 small{font-size:10px;letter-spacing:1px}.ds-hero49>i{font-size:48px;font-style:normal;text-align:center}.hero-art49{width:100%;height:auto;object-fit:contain}
+body .ds-hero49>div>button{background:var(--ds-primary,#142C4B)!important;color:var(--ds-on-primary,#FFFFFF)!important;border-radius:22px;font-size:12px;padding:8px 12px}
+.ds-seasoncards49{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+body .ds-seasoncards49 button{display:grid;place-items:center;gap:4px;padding:6px;font-size:11px;background:var(--ds-primary)!important;color:var(--ds-on-primary)!important}
+.ds-seasoncards49 img{width:100%;height:55px;object-fit:contain;border-radius:6px}
+.ds-quick49 h3{margin:12px 0 6px}.ds-quick49>div{display:flex;overflow:auto;gap:8px}
+body .ds-quick49 button{flex:0 0 88px;background:transparent!important;color:var(--ink)!important;font-size:11px;padding:4px!important;display:grid;place-items:center;gap:5px}.ds-quick49 i{font-size:26px;font-style:normal;background:var(--neo-soft);border-radius:12px;width:46px;height:46px;display:grid;place-items:center}
+body .market-filter-row{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px!important}
+body .market-filter-row>button{min-width:0!important;width:100%!important;font-size:11px!important;padding:7px 1px!important;border-radius:22px!important;min-height:36px!important}
+.ds-apps49,.ds-wheels49{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.ds-tiles49{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+body .ds-tiles49 button{display:grid;gap:4px;min-width:0;padding:4px!important;font-size:10px!important;border:1px solid var(--neo-border);color:var(--ink)!important}
+.ds-tiles49 i{display:grid;place-items:center;min-height:30px;border-radius:6px;font-style:normal}.ds-tiles49 span{overflow-wrap:anywhere}
+body :is(.ds-tiles49,.ds-apps49) button[aria-pressed=true]{outline:2px solid var(--neo-accent);outline-offset:-2px}
+.ds-wheel-box49{min-width:0;text-align:center}.ds-wheel49{width:100%;max-width:156px;aspect-ratio:1;border-radius:50%;margin:8px auto;background:radial-gradient(circle,#fff,transparent 71%),conic-gradient(red,#ff0,#0f0,#0ff,#00f,#f0f,red);touch-action:none;cursor:crosshair}
+body .ds-wheel-box49 input[type=color]{width:100%;height:40px;padding:3px!important}.ds-preview49{padding:16px;border-radius:12px;text-align:center;font-weight:700}.ds-preview49 b{display:inline-block;padding:8px 15px;border-radius:22px;margin-top:8px}
+body .market-browse.search-active40 :is(.ds-hero49,.ds-quick49,.ds-seasonrail49){display:none!important}

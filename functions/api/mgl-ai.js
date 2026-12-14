@@ -1,0 +1,2 @@
+// V3.1.70: Pages is simulation-only. No AI inference or key processing here.
+export function onRequest(){return new Response(JSON.stringify({ready:false,kind:"moved",service:"mgl-ai-test-lab",endpoint:"https://mgl-ai-test-lab.varunsingh000999.workers.dev/api/mgl-ai",message:"AI is hosted in the separate Test Lab Worker. Use the latest app."}),{status:410,headers:{"content-type":"application/json; charset=utf-8","cache-control":"no-store"}})}

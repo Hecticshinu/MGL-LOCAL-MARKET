@@ -1,0 +1,10 @@
+{
+  "name": "mgl-ai-test-lab",
+  "main": "mgl-ai-test-lab.mjs",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "keep_vars": true,
+  "ai": {
+    "binding": "Ai"
+  }
+}

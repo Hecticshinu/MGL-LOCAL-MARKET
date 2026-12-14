@@ -1,0 +1,29 @@
+
+/* V3.1.51: compact collections, comfortable icon proportions and private studio. */
+body .ds-wheel49{position:relative;background:radial-gradient(circle,#fff,transparent 71%),conic-gradient(from 0deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)!important}
+.wheel-marker51{position:absolute;width:16px;height:16px;border:2px solid white;box-shadow:0 0 0 1px #555;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.wheel-exact51{display:grid;grid-template-columns:minmax(0,1fr) 38px;gap:5px;align-items:center}.wheel-exact51 input{min-width:0;font-size:11px!important;padding:5px!important}.wheel-exact51 input[type=color]{height:35px!important}
+body .intro51{grid-template-columns:minmax(0,1fr) 24%!important;min-height:0!important;padding:10px 12px!important;margin:7px 0!important;gap:6px!important}
+body .intro51 h2{font-size:17px!important;line-height:1.2!important;margin:3px 0!important}
+body .intro51 p{font-size:10px!important;margin:4px 0!important}
+body .intro51>div>button{min-height:28px!important;font-size:10px!important;padding:5px 10px!important}
+body .intro51 .hero-art49{width:100%!important;height:auto!important;max-height:76px!important;object-fit:contain!important}
+body .intro51>i{font-size:35px!important}
+.season-picks51{margin:8px 0 12px}.season-scroll51{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(94px,31%);gap:7px;overflow:auto;padding:4px 0;scrollbar-width:none}
+body .season-product51{display:flex!important;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;background:var(--ds-paper,var(--neo-surface))!important;color:var(--ds-text,var(--ink))!important;border:1px solid var(--ds-border,var(--neo-border))!important;border-radius:12px!important;padding:6px!important;text-align:left;min-height:0!important}
+.season-product51 img{display:block;width:100%;height:58px;object-fit:contain;border-radius:7px}.season-product51 b{font-size:10px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.season-product51 small{font-size:10px;color:var(--ds-accent,var(--ink));margin-top:auto}
+body .category-sheet51{width:min(96vw,520px)!important;max-height:88dvh!important}.category-sheet51 .offer-workspace-body{padding:10px!important}
+.category-sheet-top51{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11px;margin:0 0 9px}.category-sheet-top51 button{font-size:11px!important;padding:6px 10px!important;min-height:30px!important}
+body .category-sheet51 .category-grid50{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;margin:0!important;align-items:stretch}
+body .category-sheet51 .category-grid50 .category-tile51{width:100%!important;min-width:0!important;max-width:none!important;min-height:73px!important;height:auto!important;display:flex!important;flex-direction:column;justify-content:center;align-items:center;gap:4px!important;padding:6px 3px!important;border:1px solid var(--ds-border,var(--neo-border))!important;border-radius:10px!important;background:var(--ds-soft,var(--neo-soft))!important;color:var(--ds-text,var(--ink))!important}
+body .category-sheet51 .category-tile51 img{width:54px!important;height:38px!important;object-fit:contain!important}
+body .category-sheet51 .category-tile51 span{font-size:10px!important;line-height:1.2!important;white-space:normal!important;overflow-wrap:anywhere}
+body[data-role=Customer] .market-browse .market-category-strip .market-category{height:70px!important;min-height:70px!important;max-height:none!important;justify-content:center}
+body[data-role=Customer] .market-category img{width:45px!important;height:34px!important;object-fit:contain!important}
+body[data-role=Customer] .main-art49,body[data-role=Customer] .all-art49{object-fit:contain!important;flex-shrink:0!important}
+body[data-role=Customer] .banner-strip33 .banner-card33{min-height:103px!important;grid-template-columns:38% minmax(0,1fr)!important}
+body[data-role=Customer] .banner-strip33 .banner-card33 img{height:88px!important;object-fit:contain!important}
+body[data-role=Customer] .market-browse.search-active40 :is(.intro51,.season-picks51,.ds-season-heading50){display:none!important}
+.studio-status50{flex-wrap:wrap}.studio-status50 span{flex:1 1 100%}.studio-status50 button{flex:1}
+
+.match-advanced51{border:1px solid var(--neo-border);border-radius:9px;padding:9px;margin:5px 0}.match-advanced51 summary{font-weight:650;font-size:12px;cursor:pointer}.promotion-drafts51 .plan-row43{align-items:center}.studio-actions50[data-saved=true]{border-radius:8px;outline:1px solid var(--neo-border)}

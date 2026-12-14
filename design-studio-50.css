@@ -1,0 +1,72 @@
+
+/* V3.1.50: compact Customer screen, private draft studio and professional upload. */
+body[data-role=Customer]{font-size:13px!important}
+body[data-role=Customer] main{padding:8px 12px 112px!important}
+body[data-role=Customer] header{min-height:58px!important;padding:8px 12px!important}
+body[data-role=Customer] .brand-icon{width:36px!important;height:36px!important}
+body[data-role=Customer] .market-location{margin:4px 0 7px!important;padding:3px 0!important}
+body[data-role=Customer] .market-location b{font-size:13px!important}
+body[data-role=Customer] .market-location small{font-size:10px!important}
+body[data-role=Customer] .market-switch{padding:3px!important;margin:5px 0 8px!important;gap:5px!important}
+body[data-role=Customer] .market-switch button{min-height:44px!important;height:44px!important;font-size:13px!important;gap:6px!important;padding:4px!important;border-radius:10px!important}
+body[data-role=Customer] .main-art49{width:39px!important;height:39px!important}
+body[data-role=Customer] .market-search{margin:6px 0!important;min-height:40px!important;padding:5px 9px!important}
+body[data-role=Customer] .market-search input{font-size:12px!important;min-height:30px!important}
+.ds-season-heading50{display:flex;align-items:center;justify-content:space-between;margin:9px 0 2px;font-size:12px}.ds-season-heading50 small{color:var(--muted);font-size:10px}
+body .ds-seasonrail49{gap:5px;padding:4px 0!important}
+body .ds-seasonrail49 button{flex:0 0 60px!important;min-height:70px!important;font-size:10px!important;gap:2px!important}
+body .ds-seasonrail49 i{height:46px!important;font-size:28px!important}
+body .ds-seasonrail49 .all-art49{width:51px!important;height:48.45px!important}
+body .ds-hero49{padding:12px!important;margin:6px 0 8px!important;border-radius:13px!important;gap:6px!important;min-height:112px}
+body .ds-hero49 h2{font-size:20px!important;line-height:1.12!important}
+body .ds-hero49 p{font-size:11px!important;margin:5px 0 7px!important}
+body .ds-hero49>div>button{min-height:32px!important;font-size:11px!important;padding:6px 10px!important}
+body .ds-festive50{border:2px solid var(--ds-primary);position:relative}
+body .ds-festive50[data-season=christmas]{background:radial-gradient(circle at 90% 12%,#ffffff33 0 2px,transparent 3px),linear-gradient(125deg,var(--ds-bg),var(--ds-bg))!important;background-size:22px 22px,auto!important}
+body .ds-festive50[data-season=christmas] :is(h2,p,small){color:var(--ds-on-bg)!important}
+body .ds-festive50[data-season=winter]{background-image:radial-gradient(circle at 20% 20%,#ffffff88 0 1.5px,transparent 2px),linear-gradient(var(--ds-bg),var(--ds-bg))!important;background-size:18px 18px,auto!important}
+body .ds-festive50[data-season=newyear]{background-image:radial-gradient(circle at 20% 20%,#e9c47c55 0 1px,transparent 2px),linear-gradient(var(--ds-bg),var(--ds-bg))!important;background-size:17px 19px,auto!important}
+body .ds-seasoncards49 img{height:44px!important}
+body .ds-quick49 h3,body[data-role=Customer] .market-section-title h3{font-size:14px!important;margin:0!important}
+body .ds-quick49{margin:9px 0!important}
+body .ds-quick49>div{justify-content:flex-start!important;gap:5px!important}
+body .ds-quick49 button{flex:0 0 77px!important;font-size:10px!important}
+body .ds-quick49 i{width:38px!important;height:38px!important;font-size:23px!important}
+body[data-role=Customer] .market-browse .market-category-strip .market-category{flex:0 0 62px!important;width:62px!important;min-width:62px!important;max-width:62px!important;height:67px!important;max-height:67px!important;padding:3px!important;gap:3px!important}
+body[data-role=Customer] .market-category img{width:44px!important;height:36px!important;object-fit:contain!important}
+body[data-role=Customer] .market-category span{font-size:10px!important}
+.category-grid50{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:10px}.category-grid50 .market-category{display:grid;justify-items:center;gap:4px;min-width:0;background:var(--neo-soft);color:var(--ink);padding:8px;font-size:11px}.category-grid50 img{width:56px!important;height:44px!important}
+body[data-role=Customer] .banner-strip33 .banner-card33{min-height:91px!important;padding:8px!important;gap:7px!important}
+body[data-role=Customer] .banner-strip33 .banner-card33 img{height:76px!important}
+body[data-role=Customer] .banner-card33 b{font-size:14px!important}
+body[data-role=Customer] .banner-card33 span>span{font-size:11px!important}
+body[data-role=Customer] .market-filter-row{gap:4px!important;margin:7px 0!important}
+body[data-role=Customer] .market-filter-row>button{min-height:32px!important;font-size:10px!important;border:1px solid var(--neo-border)!important;padding:5px 1px!important}
+body[data-role=Customer] .market-product-grid,body[data-role=Customer] .market-shop-grid{gap:7px!important;min-width:0!important}
+body[data-role=Customer] .market-product-card{min-width:0!important;overflow:hidden!important;padding:6px!important;gap:4px!important;border-radius:11px!important}
+body[data-role=Customer] .product-image44{display:flex!important;flex-direction:column!important;gap:4px!important;min-width:0!important;overflow:hidden!important;position:relative!important}
+body[data-role=Customer] .product-image44 .market-photo{width:100%!important;height:82px!important;min-height:0!important;padding:0!important}
+body[data-role=Customer] .product-image44 .market-photo img{height:82px!important;object-fit:contain!important}
+body[data-role=Customer] .product-image44 .add44{position:static!important;inset:auto!important;transform:none!important;width:100%!important;min-width:0!important;max-width:100%!important;min-height:30px!important;padding:4px!important;margin:0!important;font-size:11px!important;box-sizing:border-box!important}
+body[data-role=Customer] .product-image44 .qty46{justify-content:space-between!important}
+body[data-role=Customer] .market-product-copy{padding:3px!important;gap:3px!important}
+body[data-role=Customer] .market-product-title{font-size:12px!important;line-height:1.25!important;overflow-wrap:anywhere!important}
+body[data-role=Customer] .market-price{font-size:14px!important}
+body[data-role=Customer] .market-shop-card{min-width:0!important;padding:7px!important;font-size:12px!important}
+body[data-role=Customer] .market-bottom-nav{padding:4px!important;gap:2px!important;border-radius:15px!important;min-height:0!important}
+body[data-role=Customer] .market-bottom-nav button{background:transparent!important;color:var(--ink)!important;min-height:44px!important;gap:2px!important;padding:4px 1px!important;box-shadow:none!important;font-size:10px!important}
+body[data-role=Customer] .market-bottom-nav button.chosen{background:transparent!important;color:var(--neo-accent-text)!important}
+body[data-role=Customer] .market-bottom-nav button.chosen span{color:var(--neo-accent-text)!important}
+body[data-role=Customer] .market-bottom-nav button svg,body[data-role=Customer] .market-bottom-nav button img{width:27px!important;height:27px!important;padding:0!important;background:transparent!important}
+body[data-role=Customer] .market-bottom-nav button.chosen svg{background:var(--neo-soft)!important;border-radius:8px!important;padding:2px!important}
+body[data-role=Customer] .market-cart-float44.cart-pill48{bottom:calc(64px + env(safe-area-inset-bottom,0px))!important;min-height:39px!important}
+body[data-role] :is(h1,h2,h3,h4,p,button,label,summary,.settings-menu-copy b,.settings-menu-copy small)::first-letter{text-transform:uppercase}
+body .file-picker50{position:relative;display:flex!important;align-items:center;gap:11px;border:1px dashed var(--neo-border);background:var(--neo-soft);border-radius:12px;padding:14px;cursor:pointer;margin:9px 0}
+.file-picker50 span{display:grid;gap:3px;min-width:0}.file-picker50 small{font-size:11px;color:var(--muted);overflow-wrap:anywhere}.file-picker50 input[type=file]{position:absolute!important;inset:0!important;opacity:0!important;width:100%!important;height:100%!important;cursor:pointer;margin:0!important}
+.profile-portrait50{text-align:center}.profile-portrait50 svg,.profile-portrait50 img{width:76px!important;height:76px!important;border-radius:50%;object-fit:cover}.profile-photo50{object-fit:cover!important;border-radius:50%!important}
+.studio-status50{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px;border-radius:11px;background:var(--neo-soft);margin:10px 0}
+.studio-status50 span{display:grid;gap:3px}.studio-status50 small{font-size:10px;color:var(--muted)}.studio-status50 button{min-height:34px;font-size:11px!important;padding:7px!important}
+.studio-actions50{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.studio-actions50 button{flex:1;min-width:0;padding:7px!important;min-height:36px;font-size:11px!important}
+body .preview-dialog50{width:min(96vw,530px)!important;max-height:94dvh!important}.preview-dialog50 .offer-workspace-body{padding:5px!important}.preview-note50{text-align:center;font-size:11px;font-weight:700;padding:5px;color:var(--muted)}
+.preview-frame50{border:1px solid var(--neo-border);border-radius:15px;width:100%;height:70dvh;display:block;background:white}.preview-ribbon50{background:#173d32;color:white;padding:5px;text-align:center;font-size:11px;font-weight:700}
+body .banner-upload42{position:relative;cursor:pointer}body .banner-upload42 input[type=file]{opacity:0!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;cursor:pointer}

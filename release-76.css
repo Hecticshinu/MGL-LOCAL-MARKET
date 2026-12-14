@@ -1,0 +1,97 @@
+
+/* MGL LOCAL MARKET V3.1.76 — shared compact controls and banner studio polish */
+.text-button,.app-back-row button,.app-back-row .app-back-button,.staff-back63,.mgl-back-control,.v75-back,.choice-close{
+ min-width:0!important;min-height:34px!important;height:34px!important;padding:6px 11px!important;
+ border-radius:10px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ gap:6px!important;background:var(--neo-soft,#edf3ed)!important;color:var(--neo-ink,var(--ink,#24483b))!important;
+ border:1px solid var(--neo-border,var(--line,#dce6de))!important;box-shadow:none!important;
+ font-size:12px!important;font-weight:650!important;line-height:1.15!important;
+}
+.text-button{margin:4px 0 10px!important}
+.staff-back63,.mgl-back-control,.v75-back,.choice-close{width:34px!important;min-width:34px!important;padding:0!important}
+.choice-head .choice-close{border-radius:9px!important}
+.v76-banner-upload{display:grid;gap:7px;margin:9px 0}
+.v76-banner-guide,.v76-image-meta{display:block;font-size:11px!important;line-height:1.45;color:var(--muted,#63746e)}
+.v76-banner-toggle{display:flex!important;align-items:flex-start;gap:9px!important;padding:10px 12px!important;border:1px solid var(--neo-border,#dce6de)!important;border-radius:11px!important;background:var(--neo-surface,#fff)!important}
+.v76-banner-toggle input{width:16px!important;height:16px!important;min-width:16px!important;margin:2px 0 0!important;accent-color:#1e7053}
+.v76-banner-toggle span{display:grid;gap:2px}
+.v76-banner-toggle b{font-size:12px!important;font-weight:700}
+.v76-banner-toggle small{font-size:10px!important;line-height:1.4;color:var(--muted,#63746e)}
+.banner-live42 .banner-card33{aspect-ratio:3/1;min-height:120px;overflow:hidden;position:relative}
+.banner-live42 .banner-card33>img{width:100%;height:100%;object-fit:cover}
+.banner-live42 .banner-card33>span{position:absolute;left:0;right:0;bottom:0;padding:12px;background:linear-gradient(transparent,#000a);color:#fff}
+.banner-live42 .banner-card33>span[hidden]{display:none!important}
+.v74-art{display:grid;gap:8px}
+.v74-art .v66-upload{border:1px dashed var(--neo-border,#cbd9cf);border-radius:12px;padding:13px;background:var(--neo-surface,#fff)}
+.v74-art .v76-art-guide{font-size:11px;line-height:1.45;color:var(--muted,#63746e)}
+.v76-custom-festival{display:grid;gap:12px;padding:14px;border:1px solid var(--neo-border,#dce6de);border-radius:14px;background:var(--neo-surface,#fff);margin:12px 0}
+.v76-custom-festival>div{display:grid;gap:3px}
+.v76-custom-festival>div b{font-size:14px}
+.v76-custom-festival>div small{font-size:11px;color:var(--muted,#63746e);line-height:1.4}
+.v76-custom-festival form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;align-items:end}
+.v76-custom-festival form label{margin:0;font-size:11px}
+.v76-custom-festival form input{min-width:0}
+.v76-custom-festival form button{white-space:nowrap;min-height:42px}
+.v76-image-only-label{position:absolute!important;left:12px;top:12px;z-index:1;color:#fff;background:#0008;padding:5px 8px;border-radius:7px;font-size:10px}
+.v75-banner-group{margin:5px 0}
+@media(max-width:520px){.v76-custom-festival form{grid-template-columns:1fr}.v76-custom-festival form button{width:100%}}
+
+/* Studio's optional banner-text switch uses the same compact treatment as promotions. */
+.v74-art .v66-check{
+ display:flex!important;align-items:center!important;gap:8px!important;
+ padding:9px 11px!important;margin:5px 0!important;
+ border:1px solid var(--neo-border,#dce6de)!important;border-radius:10px!important;
+ background:var(--neo-surface,#fff)!important;color:var(--neo-ink,var(--ink,#24483b))!important;
+ font-size:12px!important;font-weight:650!important;line-height:1.35!important;
+}
+.v74-art .v66-check input{
+ width:16px!important;height:16px!important;min-width:16px!important;
+ margin:0!important;flex:none!important;accent-color:#1e7053;
+}
+
+/* V3.1.77 — Design Studio upload matches Promotions Management. */
+.v76-studio-banner{display:grid;gap:9px}
+.v76-studio-banner .banner-upload42{position:relative;display:flex!important;align-items:center;gap:11px;padding:13px!important;border:1px dashed var(--neo-border,#cbd9cf)!important;border-radius:13px!important;background:var(--neo-surface,#fff)!important;min-height:68px}
+.v76-studio-banner .banner-upload42>span:not(.banner-upload-art42){display:grid;gap:3px;min-width:0}
+.v76-studio-banner .banner-upload42 b{font-size:13px}
+.v76-studio-banner .banner-upload42 small{font-size:11px;color:var(--muted,#63746e)}
+.v76-studio-banner .banner-upload42 input[type=file]{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;opacity:0!important;cursor:pointer}
+.v76-studio-banner .v76-banner-guide{font-size:11px;line-height:1.45;color:var(--muted,#63746e)}
+.v76-studio-banner .v76-studio-fileinfo{display:grid;gap:5px}
+.v76-studio-banner .v76-studio-fileinfo img{width:100%;max-height:150px;aspect-ratio:3/1;object-fit:cover;border-radius:11px;border:1px solid var(--neo-border,#dce6de)}
+.v76-studio-banner .v76-studio-fileinfo small{font-size:11px;color:var(--muted,#63746e)}
+.v76-studio-empty{min-height:70px;display:grid;place-items:center;border:1px dashed var(--neo-border,#dce6de);border-radius:11px;background:var(--neo-soft,#f4f7f4);font-size:11px;color:var(--muted,#63746e)}
+.v76-studio-banner .v76-banner-toggle{display:flex!important;align-items:flex-start;gap:9px!important;padding:10px 12px!important;border:1px solid var(--neo-border,#dce6de)!important;border-radius:11px!important;background:var(--neo-surface,#fff)!important}
+.v76-studio-banner .v76-banner-toggle input{width:16px!important;height:16px!important;min-width:16px!important;margin:2px 0 0!important;accent-color:#1e7053}
+.v76-studio-banner .v76-banner-toggle span{display:grid;gap:2px}
+.v76-studio-banner .v76-banner-toggle b{font-size:12px!important}
+.v76-studio-banner .v76-banner-toggle small{font-size:10px!important;line-height:1.4;color:var(--muted,#63746e)}
+.v76-festival-remove{grid-column:1/-1;min-height:30px!important;padding:5px 9px!important;font-size:10px!important}
+.choice-dialog .choice-head.mgl-dialog-head-back77{justify-content:flex-start!important;gap:10px!important}
+.choice-dialog .mgl-dialog-head-back77 h3{flex:1;min-width:0}
+.choice-dialog .choice-close.mgl-dialog-back77{width:36px!important;min-width:36px!important;height:36px!important;min-height:36px!important;padding:6px!important;border-radius:11px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;background:var(--neo-soft,#edf3ed)!important;color:var(--ink,#24483b)!important;border:1px solid var(--neo-border,#dce6de)!important;box-shadow:none!important;font-size:0!important}
+.choice-dialog .choice-close.mgl-dialog-back77 svg{width:19px;height:19px}
+.choice-dialog .choice-close:not(.mgl-dialog-back77){border-radius:11px!important}
+
+/* V3.1.78 — enforce compact square-arrow controls and compact Studio checkboxes. */
+.mgl-compact-back78,.choice-dialog .choice-close.mgl-dialog-back77,
+.app-back-row button,.app-back-row .app-back-button,.staff-back63,.mgl-back-control,.v75-back{
+ width:28px!important;min-width:28px!important;max-width:28px!important;height:28px!important;min-height:28px!important;max-height:28px!important;
+ padding:4px!important;border-radius:7px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ background:var(--neo-soft,#edf3ed)!important;border:1px solid var(--neo-border,#dce6de)!important;box-shadow:none!important;font-size:0!important;line-height:1!important;
+}
+.mgl-compact-back78 svg,.choice-dialog .choice-close.mgl-dialog-back77 svg{width:17px!important;height:17px!important;flex:none!important}
+.v66-check,.v76-banner-toggle{gap:7px!important;padding:6px 8px!important;align-items:center!important}
+.v66-check input[type=checkbox],.v76-banner-toggle input[type=checkbox],.v78-studio-promo input[type=checkbox]{
+ width:13px!important;height:13px!important;min-width:13px!important;max-width:13px!important;margin:0!important;flex:0 0 13px!important;accent-color:#1e7053!important;
+}
+.v78-studio-promo{display:grid;gap:9px}
+.v78-studio-promo .banner-live42{display:grid;gap:6px}
+.v78-studio-promo .banner-card33{position:relative;display:block;aspect-ratio:3/1;min-height:112px;overflow:hidden;border-radius:12px;background:var(--neo-soft,#edf3ed)}
+.v78-studio-promo .banner-card33>img{display:block;width:100%;height:100%;min-height:112px;object-fit:cover}
+.v78-studio-promo .banner-card33>span{position:absolute;left:0;right:0;bottom:0;padding:10px 12px;color:#fff;background:linear-gradient(transparent,#000b);display:grid;gap:2px}
+.v78-studio-promo .banner-card33>span[hidden]{display:none!important}
+.v78-studio-promo .banner-card33>span b{font-size:13px}
+.v78-studio-promo .banner-card33>span p{margin:0;font-size:11px}
+.v78-studio-promo .banner-card33>span small{font-size:9px}
+.v78-studio-promo .v76-image-meta{font-size:10px}
